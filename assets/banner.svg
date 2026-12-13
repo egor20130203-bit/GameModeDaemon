@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+<title id="title">GameModeDaemon • Windows x64</title>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081222"/><stop offset="1" stop-color="#10354a"/></linearGradient>
+ <linearGradient id="bolt" x2=".3" y2="1"><stop stop-color="#99ffdb"/><stop offset="1" stop-color="#00d9f9"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#7cf9ff" stroke-opacity=".13" fill="none"/></pattern>
+ <path id="signal" d="M796 144h47l13-16 13 16h26l24-61 25 103 34-150 27 119 17-44 19 33h31l13-14 13 14h102"/>
+</defs>
+<rect width="1200" height="250" rx="22" fill="url(#bg)"/>
+<path d="M860 0h318q22 0 22 22v206q0 22-22 22H742Z" fill="url(#grid)"/>
+<g fill="none" stroke="#4cfede" stroke-linejoin="round"><use href="#signal" stroke-width="16" opacity=".08"/><use href="#signal" stroke-width="4"/></g>
+<path d="M115 45L48 139h48l-15 67 75-103h-49l23-58Z" fill="url(#bolt)"/>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="185" y="139" font-size="66" font-weight="700" letter-spacing="-2" fill="#f3faff">GameMode<tspan fill="#56f4dc">Daemon</tspan></text>
+<text x="190" y="183" fill="#bbd3e6" font-size="19" font-weight="600" letter-spacing="3">WINDOWS x64   /   RUST   /   7.2.0</text></g>
+</svg>
